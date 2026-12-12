@@ -4,7 +4,7 @@
 
 Many places, including Bangladesh, have no ready-to-use national IDF database, and sub-daily (pluviograph) records are limited. Engineers often rebuild the same Gumbel + empirical-reduction workflow by hand in Excel. This repo makes that workflow reusable, tested and transparent.
 
-**Browser calculator:** `https://YOUR-USERNAME.github.io/rainfall-idf/` (see "Publish" below). Paste annual maxima, get tables and a chart. Nothing is uploaded.
+**Browser calculator:** `https://Heijahid.github.io/rainfall-idf/` (see "Publish" below). Paste annual maxima, get tables and a chart. Nothing is uploaded.
 
 ## What it does
 - Frequency analysis: **Gumbel (EV1)** and **Log-Pearson III**
